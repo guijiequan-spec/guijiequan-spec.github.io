@@ -30,6 +30,11 @@ config/sources.json     RSS 源与关键词配置
 python scripts/update.py --input new_items.json
 ```
 
+> **统计区间自动顺延**：`update.py` 每次运行都会按条目实际最早/最晚日期重写 `layoffs.json` 的
+> `period_note`（页面顶部副标题、「覆盖月份」KPI 说明均读取该字段），并联动重算
+> `summary.json/.js`。**不要再在页面里手写「2026 年 1—10 月」之类的固定区间**——只要当日条目已入库，
+> 顶部数字与月份范围会自动更新到今天。`--touch` 同样会刷新 `period_note`。
+
 3. 重新发布（WorkBuddy 托管站）
 4. **推送 GitHub Pages 镜像（必做，与第 3 步同等重要）**：
 

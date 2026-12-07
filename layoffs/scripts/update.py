@@ -67,6 +67,25 @@ def _blank(v):
     return (not s) or any(s == p or s.startswith(p) for p in PLACEHOLDER)
 
 
+def _fmt_ymd(d):
+    return int(d[0:4]), int(d[5:7]), int(d[8:10])
+
+
+def compute_period_note(items):
+    """从条目实际日期推导页面副标题 / KPI 说明所使用的统计区间。
+    每次跑 update.py 都会重写，避免页面上「2026 年 1—10 月」这类硬编码停留在过去。"""
+    ds = sorted({it.get('date', '') for it in items if it.get('date')})
+    if not ds:
+        return ''
+    y1, m1, d1 = _fmt_ymd(ds[0])
+    y2, m2, d2 = _fmt_ymd(ds[-1])
+    if y1 == y2:
+        if m1 == m2:
+            return '%d 年 %d 月 %d 日 — %d 日 · 全年汇总（每日增量更新）' % (y1, m1, d1, d2)
+        return '%d 年 %d 月 — %d 年 %d 月 %d 日 · 全年汇总（每日增量更新）' % (y1, m1, y2, m2, d2)
+    return '%d 年 %d 月 %d 日 — %d 年 %d 月 %d 日 · 全年汇总（每日增量更新）' % (y1, m1, d1, y2, m2, d2)
+
+
 def normalize(it):
     """补齐 2026 全年版新增字段，保证前端渲染与缺失标注一致。"""
     for k in ('scope', 'dept', 'reason', 'pct_text'):
@@ -131,9 +150,13 @@ def main():
         insights = load(args.insights) if args.insights else None
         added, updated = merge(data, new_items, insights)
 
+    # 每次入库都刷新页面顶部/副标题所用的统计区间，杜绝「1—10 月」硬编码留在过去
+    data['period_note'] = compute_period_note(data.get('items', []))
+
     save(data)
     print('条目：%d → %d（新增 %d，更新 %d）' % (before, len(data['items']), added, updated))
     print('更新时间：%s' % data['updated_at'])
+    print('统计区间：%s' % data.get('period_note'))
 
     # 入库后必须重算分层汇总，否则页面上的总数会和明细脱节
     try:

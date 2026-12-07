@@ -66,9 +66,21 @@
     var cos = {};
     items.forEach(function (i) { cos[i.company] = 1; });
 
+    var allItems = (state.data && state.data.items) || items;
+    var ym = [];
+    allItems.forEach(function (i) { if (i.date) { ym.push(i.date.slice(0, 7)); } });
+    ym.sort();
+    var periodCaption = (state.data && state.data.period_note) || '';
+    if (!periodCaption && ym.length) {
+      var a = ym[0], b = ym[ym.length - 1];
+      periodCaption = a.slice(0, 4) + ' 年 ' + parseInt(a.slice(5, 7), 10) + ' 月 — ' +
+        (a.slice(0, 4) === b.slice(0, 4) ? '' : b.slice(0, 4) + ' 年 ') +
+        parseInt(b.slice(5, 7), 10) + ' 月';
+    }
+
     var html = [
       kpi('k1', '收录条目', items.length, '条', '当前筛选范围内'),
-      kpi('k2', '覆盖月份', Object.keys(months).length, '个月', '2026 年 1 月 — 10 月'),
+      kpi('k2', '覆盖月份', Object.keys(months).length, '个月', periodCaption || '—'),
       kpi('k3', '有明确人数（筛选内）', withNum, '条',
         '共 ' + items.length + ' 条中，' + (items.length - withNum) + ' 条未披露人数'),
       kpi('k4', '数据待补 / 待核实', flagged, '条', '缺失字段或未获官方确认')

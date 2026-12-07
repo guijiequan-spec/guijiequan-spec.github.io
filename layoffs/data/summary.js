@@ -1,6 +1,6 @@
 window.__SUMMARY__ = {
- "generated_at": "2026-12-07 09:16",
- "source_updated_at": "2026-12-07 09:16",
+ "generated_at": "2026-12-07 09:30",
+ "source_updated_at": "2026-12-07 09:30",
  "basis": {
   "period": "2026-01-01 至 2026-10-27",
   "items_total": 221,
