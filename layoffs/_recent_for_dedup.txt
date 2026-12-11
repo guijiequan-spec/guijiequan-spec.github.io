@@ -1,0 +1,76 @@
+2026-12-07 | 诺华（Novartis）中国 · 肿瘤（肺癌）业务销售团队 | 医药 | 中国区 | rumor | scale=200 | id=novartis-china-lung-onc-20261207
+2026-12-07 | 辉瑞中国（Pfizer China）· 广阔市场事业部 | 医药 | 中国区 | confirmed | scale=None | id=pfizer-china-broadmarket-20261207
+2026-12-07 | 葛兰素史克中国（GSK China）· HIV 产品线 | 医药 | 中国区 | confirmed | scale=None | id=gsk-china-hiv-20261207
+2026-12-07 | 安斯泰来中国（Astellas China）· 泌尿肿瘤与移植团队 | 医药 | 中国区 | confirmed | scale=None | id=astellas-china-20261207
+2026-12-06 | 清远市诚洋新材料有限公司（连州清远民族工业园） | 化工新材料 / 功能材料制造 | 国内 | rumor | scale=121 | id=qingyuan-chengyang-materials-20261206
+2026-12-05 | 中山崇高玩具制品厂有限公司（40 年玩具老厂） | 玩具 / 塑胶代工制造 | 国内 | confirmed | scale=None | id=zhongshan-chonggao-toy-20261205
+2026-12-05 | 济宁永旺购物中心（永旺 AEON 山东济宁门店） | 零售 / 商超 | 国内 | confirmed | scale=None | id=jining-aeon-20261205
+2026-12-04 | 奥迪中国（Audi China）· 研发、销售、公关等职能团队 | 汽车 | 国内 | rumor | scale=None | id=audi-china-20261204
+2026-12-03 | 资生堂化妆品制造有限公司上海工厂（资生堂在华合并子公司，运营约 28 年） | 日化 / 快消 | 国内 | confirmed | scale=None | id=shiseido-shanghai-20261203
+2026-12-03 | 恒安嘉新（北京）科技股份公司 | 网络安全 / IT 服务 | 国内 | confirmed | scale=None | id=henganjiaxin-20261203
+2026-12-02 | 快手科技（01024.HK）· 主站、海外、安全、商业化等部门 | 互联网 / 电商 | 国内 | rumor | scale=None | id=kuaishou-newround-20261202
+2026-12-02 | 三星电子（Samsung Electronics）设备体验（DX）部门 | 消费电子 | 境外 | rumor | scale=None | id=samsung-dx-20261202
+2026-12-01 | 杭州娃哈哈集团有限公司（全国生产基地；至少 6 家娃哈哈生产公司） | 食品 / 饮料 | 国内 | confirmed | scale=None | id=wahaha-6factories-20261201
+2026-12-01 | 追觅科技（Dreame）· 智能清洁 / 智能家电 / 星空计划（整车与手机预研） | 家电 / 智能清洁 | 国内 | rumor | scale=None | id=dreame-20261201
+2026-11-30 | 杭州建工集团（前身 1949 年杭州建筑公司；杭州中院裁定破产清算，案号（2026）浙 01 破 156 号） | 建筑 / 基建工程 | 国内 | confirmed | scale=None | id=hangzhou-jiangong-20261130
+2026-11-29 | 杭州娃哈哈集团有限公司下沙生产基地 | 食品 / 饮料 | 国内 | confirmed | scale=None | id=wahaha-xiasha-20261129
+2026-11-29 | 中国铁建中铁十五局集团有限公司 | 建筑 / 基建工程 | 国内 | confirmed | scale=None | id=crcc-15-20261129
+2026-11-29 | 梅赛德斯-奔驰集团（Mercedes-Benz Group AG）德国非生产部门 | 汽车 | 境外 | confirmed | scale=None | id=mercedes-benz-20261129
+2026-11-28 | 上海善臻文化传媒有限公司（墨鱼旅行运营主体）及全资子公司上海墨鱼旅行社有限公司 | 在线旅游 / 社交旅行平台 | 国内 | confirmed | scale=None | id=moyu-travel-20261128
+2026-11-28 | 东莞中汽宏远汽车有限公司（龙洲股份 002682.SZ 控股孙公司） | 汽车 / 客车制造 | 国内 | confirmed | scale=None | id=zhongqi-hongyuan-20261128
+2026-11-28 | 山东隆华高分子材料股份有限公司（隆华新材 301149.SZ 控股子公司） | 化工新材料 / 聚酰胺树脂 | 国内 | confirmed | scale=None | id=longhua-20261128
+2026-11-27 | 快手科技（01024.HK）· 生活服务事业部 | 互联网 / 本地生活 | 国内 | rumor | scale=None | id=kuaishou-life-20261127
+2026-11-27 | 株式会社 Marvelous（日本上市游戏公司，《牧场物语》系列开发商） | 游戏 | 境外 | confirmed | scale=65 | id=marvelous-20261127
+2026-11-26 | 腾讯控股有限公司（00700.HK）· AI 助手元宝产品团队 | 人工智能 / C端AI助手 | 国内 | rumor | scale=None | id=tencent-yuanbao-20261126
+2026-11-26 | 思爱普 SAP SE（德国沃尔多夫） | 软件 / 企业应用 | 境外 | rumor | scale=None | id=sap-20261126
+2026-11-26 | XL Games（韩国游戏工作室，《上古世纪》系列开发商） | 游戏 | 境外 | confirmed | scale=None | id=xl-games-20261126
+2026-11-25 | 成都新世纪妇女儿童医院有限公司（新世纪医疗控股有限公司 01518.HK 非全资附属公司） | 医疗服务 / 妇幼保健 | 国内 | confirmed | scale=None | id=new-century-chengdu-20261125
+2026-11-25 | A1 Österreich（A1 Telekom Austria 奥地利运营子公司，上市主体 Telekom Austria AG / A1 Group） | 通信设备 / 电信运营 | 境外 | confirmed | scale=430 | id=a1-telekom-austria-20261125
+2026-11-25 | Capricor Therapeutics, Inc.（Nasdaq: CAPR，美国圣迭戈细胞疗法 / 外泌体生物医药公司） | 生物医药 | 境外 | rumor | scale=None | id=capricor-fda-20261125
+2026-11-24 | LG 电子（LG Electronics）波兰姆瓦瓦（Mława）电视工厂及园区内合作企业 | 消费电子 | 境外 | confirmed | scale=759 | id=lg-electronics-mlawa-20261124
+2026-11-24 | 浙江三国精密机电有限公司（日本株式会社三国 MIKUNI，TSE 7247 全资子公司） | 燃气具零部件 / 精密机电制造 | 国内 | confirmed | scale=160 | id=mikuni-zhejiang-20261124
+2026-11-24 | 宣城海螺建筑光伏科技有限公司（海螺光伏；*ST雅博 / 山东雅博科技 002323.SZ 参股 22.2222% 的非控股公司） | 光伏 | 国内 | confirmed | scale=None | id=yabo-hailuo-pv-20261124
+2026-11-24 | 海庭（Seatrium，新加坡岸外与海事工程集团，前胜科海事与吉宝岸外与海事 2023 年合并主体） | 船舶制造 / 海工装备 | 境外 | confirmed | scale=220 | id=seatrium-sg-20261124
+2026-11-24 | Office Depot France（法国办公用品零售连锁，运营主体 Ankaa，属 Alkor 合作社体系） | 零售 / 办公用品 | 境外 | confirmed | scale=None | id=officedepot-france-20261124
+2026-11-24 | 谷歌云印度（Google Cloud India，Alphabet / Google 旗下云业务主体） | 云计算 / 企业软件服务 | 境外 | denied | scale=None | id=google-cloud-india-20261124
+2026-11-23 | Skyscanner（天巡，旅行搜索比价平台，2016 年被携程 Trip.com 集团收购） | 在线旅游 / 旅行科技 | 境外 | confirmed | scale=150 | id=skyscanner-20261123
+2026-11-23 | Eesti Energia（爱沙尼亚国有能源集团；涉 Enefit Industry、Enefit Power、Eesti Energia AS） | 石油 / 能源 | 境外 | confirmed | scale=None | id=eesti-energia-20261123
+2026-11-23 | Nuvve Holding Corp.（OTCQB: NVVE，美国 V2G 车网互动 / 电动车并网技术公司，总部加州圣地亚哥） | 储能 / 新能源 | 境外 | confirmed | scale=8 | id=nuvve-20261123
+2026-11-23 | Longeveron Inc.（Nasdaq: LGVN，美国临床阶段细胞治疗 / 生物医药企业，总部佛罗里达州迈阿密） | 生物医药 | 境外 | confirmed | scale=15 | id=longeveron-20261123
+2026-11-21 | David Jones（澳大利亚 / 新西兰百货零售集团，已进入自愿托管与接管程序） | 零售百货 | 境外 | confirmed | scale=None | id=david-jones-20261121
+2026-11-20 | 百济神州（BeiGene）中国商业化体系 · 广阔市场（县域）团队 | 生物医药 | 国内 | rumor | scale=None | id=beigene-cn-20261120
+2026-11-20 | 东莞德源塑胶制品有限公司（香港显昌制造厂有限公司全资子公司） | 玩具 / 塑胶代工制造 | 国内 | confirmed | scale=None | id=deyuan-plastic-dg-20261120
+2026-11-20 | 德国汉莎航空（Lufthansa Airlines，汉莎集团 Lufthansa Group 旗下核心航司品牌） | 航空 | 境外 | confirmed | scale=1000 | id=lufthansa-20261120
+2026-11-20 | 德国大陆集团（Continental AG）南非格贝哈（Gqeberha）轮胎工厂 | 轮胎制造 | 境外 | confirmed | scale=None | id=continental-sa-20261120
+2026-11-20 | Jam City（美国手游发行商，网石 Netmarble 体系，旗下《哈利波特：霍格沃茨之谜》《Cookie Jam》《Disney Emoji Blitz》） | 游戏 | 境外 | confirmed | scale=60 | id=jam-city-20261120
+2026-11-19 | 埃森哲葡萄牙（Accenture Portugal，为 Meta 提供信任与安全内容审核外包服务） | 专业服务 / IT 服务 | 境外 | confirmed | scale=950 | id=accenture-portugal-20261119
+2026-11-19 | 育碧（Ubisoft Entertainment）蒙特利尔与魁北克城工作室 | 游戏 | 境外 | confirmed | scale=166 | id=ubisoft-quebec-20261119
+2026-11-19 | 宝洁公司（Procter & Gamble, NYSE: PG）全球制造与物流体系 | 日化 / 快消 | 境外 | confirmed | scale=None | id=pg-supplychain-20261119
+2026-11-18 | 广东冠豪高新技术股份有限公司（冠豪高新，600433.SH）全资子公司湛江冠豪纸业有限公司太平厂区 | 造纸 / 特种纸 | 国内 | confirmed | scale=None | id=guanhao-gaoxin-20261118
+2026-11-18 | 宏胜饮料集团有限公司（娃哈哈体系生产与销售主体，宗馥莉实际控制） | 食品 / 饮料 | 国内 | rumor | scale=None | id=hongsheng-yinliao-20261118
+2026-11-18 | 英特尔公司（Intel Corporation）全球 IT 部门 | 半导体 | 境外 | rumor | scale=None | id=intel-it-20261118
+2026-11-18 | 毕马威澳大利亚（KPMG Australia） | 专业服务 / 会计 | 境外 | confirmed | scale=230 | id=kpmg-australia-20261118
+2026-11-18 | BAE Systems plc（英国宇航系统公司，英国最大防务承包商） | 航空 / 国防 | 境外 | confirmed | scale=1070 | id=bae-systems-20261118
+2026-11-18 | Yelp Inc.（NYSE: YELP，美国本地生活点评平台） | 本地生活 | 境外 | confirmed | scale=None | id=yelp-20261118
+2026-11-18 | Crystal Dynamics（水晶动力 / 晶体动力，《古墓丽影》系列开发商，Embracer Group 旗下） | 游戏 | 境外 | confirmed | scale=8 | id=crystal-dynamics-20261118
+2026-11-17 | Firaxis Games（《文明 / Civilization》《幽浮 / XCOM》开发商，Take-Two Interactive 旗下 2K 发行体系，美国马里兰州） | 游戏 | 境外 | confirmed | scale=None | id=firaxis-20261117
+2026-11-17 | Netflix, Inc. 游戏部门（Netflix Games，奈飞 / 网飞） | 游戏 | 境外 | confirmed | scale=None | id=netflix-games-20261117
+2026-11-17 | Bunnings Group（澳洲家居建材零售连锁，Wesfarmers 集团旗下） | 零售 / 商超 | 境外 | confirmed | scale=None | id=bunnings-20261117
+2026-11-16 | 腾讯控股有限公司（腾讯，00700.HK） | 互联网 / 电商 | 国内 | denied | scale=None | id=tencent-linktime-20261116
+2026-11-16 | 快手科技（快手，01024.HK） | 互联网 / 电商 | 国内 | rumor | scale=None | id=kuaishou-20261116
+2026-11-16 | 隆基绿能科技股份有限公司（隆基绿能，601012.SH） | 光伏 | 国内 | rumor | scale=None | id=longi-mgmt-20261116
+2026-11-16 | 山姆会员商店中国（Sam's Club China，沃尔玛中国区旗下会员制仓储零售） | 零售 / 商超 | 国内 | rumor | scale=None | id=samclub-cn-20261116
+2026-11-16 | 雷诺集团（Renault Group，法国汽车制造商）法国工业业务 | 汽车 | 境外 | confirmed | scale=None | id=renault-france-20261116
+2026-11-11 | 北京阿米奥机器人科技有限公司（阿米奥机器人，工业具身智能平台，安克创新孵化） | 机器人 / 具身智能 | 国内 | rumor | scale=None | id=amiao-robot-20261111
+2026-11-11 | Polymarket（美国预测市场平台，总部纽约，另在巴拿马注册离岸实体） | 金融科技 / 预测市场 | 境外 | confirmed | scale=None | id=polymarket-20261111
+2026-11-11 | Innoviz Technologies（Nasdaq: INVZ，以色列汽车激光雷达 / 传感器企业，总部 Rosh Ha'Ayin） | 汽车零部件 / 激光雷达 | 境外 | confirmed | scale=None | id=innoviz-20261111
+2026-11-10 | 百事公司（PepsiCo, Inc.，Nasdaq: PEP）北美业务（PepsiCo North America） | 食品 / 饮料 | 境外 | confirmed | scale=1000 | id=pepsico-na-20261110
+2026-11-10 | 波音公司商用飞机部门（Boeing Commercial Airplanes，BCA；总部西雅图） | 航空 | 境外 | confirmed | scale=None | id=boeing-bca-20261110
+2026-11-10 | 康卡斯特公司（Comcast Corporation，Nasdaq: CMCSA）「连接与平台」部门（Connectivity & Platforms） | 通信设备 | 境外 | confirmed | scale=None | id=comcast-20261110
+2026-11-10 | 澳洲航空集团（Qantas Group，澳大利亚） | 航空 | 境外 | confirmed | scale=None | id=qantas-20261110
+2026-11-10 | Tripwire Interactive（美国游戏工作室，《杀戮空间 / Killing Floor》《食人鲨 / Maneater》开发商，Embracer Group 旗下） | 游戏 | 境外 | confirmed | scale=36 | id=tripwire-20261110
+2026-11-10 | NextCure, Inc.（Nasdaq: NXTC，美国马里兰州生物医药企业） | 生物医药 | 境外 | confirmed | scale=None | id=nextcure-20261110
+2026-11-10 | Capricor Therapeutics, Inc.（Nasdaq: CAPR，美国加州圣地亚哥细胞与外泌体疗法企业） | 生物医药 | 境外 | confirmed | scale=None | id=capricor-20261110
+2026-11-09 | Crinetics Pharmaceuticals（Vertex Pharmaceuticals 福泰制药全资子公司，Nasdaq 原代码 CRNX） | 生物医药 | 境外 | confirmed | scale=78 | id=crinetics-vertex-20261109
+2026-11-09 | Coherus Oncology（原 Coherus BioSciences，Nasdaq: CHRS，美国加州生物制药企业） | 生物医药 | 境外 | confirmed | scale=None | id=coherus-oncology-20261109
+2026-11-08 | Bit Reactor（美国游戏工作室，《星球大战：零号连队 / Star Wars: Zero Company》开发商，发行方 EA） | 游戏 | 境外 | confirmed | scale=None | id=bit-reactor-20261108
