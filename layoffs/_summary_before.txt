@@ -1,0 +1,293 @@
+{
+ "generated_at": "2026-12-21 09:11",
+ "source_updated_at": "2026-12-21 09:11",
+ "basis": {
+  "period": "2026-01-01 至 2026-10-27",
+  "items_total": 234,
+  "items_with_num": 91,
+  "items_no_num": 143
+ },
+ "tiers": [
+  {
+   "key": "cn_core",
+   "tone": "main",
+   "label": "2026 年中国境内 · 可确认减员",
+   "num": 29048,
+   "count": 18,
+   "desc": "由「单次裁员公告」10,823 人（15 起）与「近 12 个月财报净减」18,225 人（3 起）相加。这是本年度中国境内唯一可被公开信息直接支撑的减员规模。"
+  },
+  {
+   "key": "cn_direct",
+   "tone": "sub",
+   "label": "　└ 其中：单次裁员公告",
+   "num": 10823,
+   "count": 15,
+   "desc": "公司公告 / 官方回应 / WARN 类申报直接披露的裁员人数。中国大陆 9 起、外企中国区 4 起、港澳台 2 起。"
+  },
+  {
+   "key": "cn_net12",
+   "tone": "sub",
+   "label": "　└ 其中：近 12 个月财报净减",
+   "num": 18225,
+   "count": 3,
+   "desc": "由财报/年报员工总数对比得出，含主动离职与自然流失，是「裁了多少」的上界。国内大厂普遍不发裁员公告，规模只体现在这里。"
+  },
+  {
+   "key": "cn_plan",
+   "tone": "sub",
+   "label": "另：目标值 / 上限值（尚在执行）",
+   "num": 1160,
+   "count": 2,
+   "desc": "公司公开的目标数或上限数，尚未执行完毕，与已发生人数分列。"
+  },
+  {
+   "key": "cn_netmulti",
+   "tone": "warn",
+   "label": "另：跨多年净减（2—5 年，不并入年度）",
+   "num": 71631,
+   "count": 4,
+   "desc": "隆基两年减 4.2 万（2023 末→2026.9）、万科五年减 1.25 万（2020→2025，不含 2026）、东方日升两年减 9,712、用友两年半减 7,451。时间跨度超出统计年度，只能作量级参照。"
+  },
+  {
+   "key": "global_core",
+   "tone": "sub",
+   "label": "全球口径 · 可确认减员",
+   "num": 70437,
+   "count": 53,
+   "desc": "把境外主体一并计入（境外单次裁员 41,389 人 / 35 起）。亚马逊 16,000 人因是全球口径（中国区未单列），未计入中国境内合计，但含在本行内。"
+  },
+  {
+   "key": "industry_ref",
+   "tone": "ref",
+   "label": "行业汇总口径（仅供参考，禁止相加）",
+   "num": 226035,
+   "count": 2,
+   "desc": "光伏 139 家两年多累计减 22.0 万、证券经纪人半年减 5,621 等统计口径。内部已包含隆基、东方日升等个别公司，与上面任何数字相加都会重复。"
+  }
+ ],
+ "layers": {
+  "direct_cn": [
+   "coloplast-cn-20261103",
+   "muth-wuxi-20261016",
+   "nokia-hz-20260831",
+   "qihang-xinweilai-20260831",
+   "xingyu-20260827",
+   "xuecheng-siyuan-20260816",
+   "hongguang-20260731",
+   "jiafeng-dg-20260714",
+   "hologic-cn-20260531",
+   "meituan-20260531",
+   "bridgestone-tw-20260511",
+   "astrazeneca-cn-20260303",
+   "benoy-hk-20260131",
+   "lg-yantai-20260131",
+   "xibei-20260115"
+  ],
+  "net12_cn": [
+   "li-auto-20261015",
+   "nio-20261009",
+   "xiaomi-20260331"
+  ],
+  "netmulti_cn": [
+   "longi-20260930",
+   "dongfang-risheng-20260930",
+   "vanke-20260831",
+   "yonyou-20260630"
+  ],
+  "plan_cn": [
+   "mikuni-zhejiang-20261124",
+   "wangwang-20260831"
+  ],
+  "industry_cn": [
+   "pv-industry-20260930",
+   "broker-industry-20260603"
+  ],
+  "global_basis": [
+   "amazon-cn-20260126"
+  ],
+  "rumor_cn": [
+   "novartis-china-lung-onc-20261207",
+   "qingyuan-chengyang-materials-20261206",
+   "bmw-brilliance-20261103",
+   "innolux-20261008"
+  ]
+ },
+ "top_cn": [
+  {
+   "company": "隆基绿能",
+   "date": "2026-09-30",
+   "num": 42000,
+   "region": "国内",
+   "layer": "netmulti"
+  },
+  {
+   "company": "万科",
+   "date": "2026-08-31",
+   "num": 12468,
+   "region": "国内",
+   "layer": "netmulti"
+  },
+  {
+   "company": "蔚来汽车",
+   "date": "2026-10-09",
+   "num": 10600,
+   "region": "国内",
+   "layer": "net12"
+  },
+  {
+   "company": "东方日升",
+   "date": "2026-09-30",
+   "num": 9712,
+   "region": "国内",
+   "layer": "netmulti"
+  },
+  {
+   "company": "用友网络",
+   "date": "2026-06-30",
+   "num": 7451,
+   "region": "国内",
+   "layer": "netmulti"
+  },
+  {
+   "company": "群创光电（Innolux）",
+   "date": "2026-10-08",
+   "num": 5800,
+   "region": "中国台湾",
+   "layer": "direct"
+  },
+  {
+   "company": "西贝餐饮",
+   "date": "2026-01-15",
+   "num": 4000,
+   "region": "国内",
+   "layer": "direct"
+  },
+  {
+   "company": "理想汽车",
+   "date": "2026-10-15",
+   "num": 3970,
+   "region": "国内",
+   "layer": "net12"
+  },
+  {
+   "company": "小米集团",
+   "date": "2026-03-31",
+   "num": 3655,
+   "region": "国内",
+   "layer": "net12"
+  },
+  {
+   "company": "美团",
+   "date": "2026-05-31",
+   "num": 2000,
+   "region": "国内",
+   "layer": "direct"
+  },
+  {
+   "company": "华晨宝马汽车有限公司（BMW Brilliance，宝马集团与华晨集团合资）",
+   "date": "2026-11-03",
+   "num": 1800,
+   "region": "国内",
+   "layer": "direct"
+  },
+  {
+   "company": "诺基亚（杭州研发中心）",
+   "date": "2026-08-31",
+   "num": 1600,
+   "region": "中国区",
+   "layer": "direct"
+  }
+ ],
+ "top_global": [
+  {
+   "company": "大众汽车集团（Volkswagen AG）",
+   "date": "2026-06-26",
+   "num": 100000,
+   "region": "境外",
+   "layer": "plan"
+  },
+  {
+   "company": "采埃孚（ZF）",
+   "date": "2026-06-30",
+   "num": 14000,
+   "region": "境外",
+   "layer": "plan"
+  },
+  {
+   "company": "大众集团（Volkswagen AG）",
+   "date": "2026-10-25",
+   "num": 12000,
+   "region": "境外",
+   "layer": "plan"
+  },
+  {
+   "company": "保时捷（Porsche）",
+   "date": "2026-10-08",
+   "num": 9000,
+   "region": "境外",
+   "layer": "plan"
+  },
+  {
+   "company": "宝马（BMW）",
+   "date": "2026-10-22",
+   "num": 8000,
+   "region": "境外",
+   "layer": "plan"
+  }
+ ],
+ "estimate": {
+  "miss_count": 92,
+  "est_count": 37,
+  "base": 29048,
+  "low": 39249,
+  "mid": 49467,
+  "high": 59685,
+  "added_low": 10201,
+  "added_mid": 20419,
+  "added_high": 30637,
+  "method": "以「2026 年中国境内可确认减员 29,048 人」为底，对 92 条未披露人数的条目做推算，其中 37 条有足够行业样本（同大类已披露 ≥4 个）。区间取大类中位数的 0.4—1.2 倍：真正的大额裁员基本藏不住，未披露人数的多为中小规模事件，故不作对称分布假设。这是推算值，不是事实值；样本不足的条目一律不估，因此结果偏保守。",
+  "rows": [
+   {
+    "id": "audi-china-20261204",
+    "company": "奥迪中国（Audi China）· 研发、销售、公关等职能团队",
+    "industry": "汽车",
+    "group": "汽车",
+    "n": 5,
+    "low": 720,
+    "high": 2160,
+    "reason": "国内「汽车」5 个已披露样本，中位数 1,800 人，取 0.4—1.2 倍"
+   },
+   {
+    "id": "nio-rumor-20261028",
+    "company": "蔚来汽车（NIO）",
+    "industry": "汽车",
+    "group": "汽车",
+    "n": 5,
+    "low": 720,
+    "high": 2160,
+    "reason": "国内「汽车」5 个已披露样本，中位数 1,800 人，取 0.4—1.2 倍"
+   },
+   {
+    "id": "audi-faw-nev-20261027",
+    "company": "奥迪一汽新能源汽车有限公司（长春 PPE 工厂）",
+    "industry": "汽车",
+    "group": "汽车",
+    "n": 5,
+    "low": 720,
+    "high": 2160,
+    "reason": "国内「汽车」5 个已披露样本，中位数 1,800 人，取 0.4—1.2 倍"
+   },
+   {
+    "id": "autocar-unknown-20261023",
+    "company": "某车企（未具名）",
+    "industry": "汽车",
+    "group": "汽车",
+    "n": 5,
+    "low": 720,
+    "high": 2160,
+    "reason": "国内「汽车」5 个已披露样本，中位数 1,800 人，取 0.4—1.2 倍"
+   },
+   {
+    "id": "zhongjin-fuzhao-20261026",
+    "company": "中金辐照（300962）",
+    "indus
